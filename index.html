@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Balikan Yuk ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff9ec4,#ffd6e8);
+    overflow:hidden;
+}
+
+.container{
+    width:420px;
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+}
+
+img{
+    width:180px;
+    margin-bottom:15px;
+}
+
+h1{
+    color:#ff3b7f;
+    margin-bottom:10px;
+}
+
+p{
+    color:#555;
+    margin-bottom:30px;
+}
+
+.buttons{
+    position:relative;
+    height:100px;
+}
+
+button{
+    border:none;
+    padding:14px 28px;
+    font-size:18px;
+    border-radius:50px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#yes{
+    background:#ff4d88;
+    color:white;
+}
+
+#yes:hover{
+    transform:scale(1.1);
+}
+
+#no{
+    position:absolute;
+    background:#444;
+    color:white;
+    left:220px;
+}
+
+.footer{
+    margin-top:20px;
+    color:#999;
+    font-size:13px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif">
+
+<h1>Hai Mantan ❤️</h1>
+
+<p>
+Aku udah mikir lama...
+Gimana kalau kita balikan lagi? 🥺
+</p>
+
+<div class="buttons">
+<button id="yes">Mau Balikan ❤️</button>
+<button id="no">Gamau 😒</button>
+</div>
+
+<div class="footer">
+Dibuat dengan modal nekat dan rasa kangen.
+</div>
+
+</div>
+
+<script>
+const noBtn = document.getElementById("no");
+const yesBtn = document.getElementById("yes");
+
+noBtn.addEventListener("mouseover", () => {
+
+const x = Math.random() * (window.innerWidth - 120);
+const y = Math.random() * (window.innerHeight - 60);
+
+noBtn.style.position = "fixed";
+noBtn.style.left = x + "px";
+noBtn.style.top = y + "px";
+
+});
+
+yesBtn.addEventListener("click", () => {
+document.body.innerHTML = `
+<div style="
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+background:linear-gradient(135deg,#ff8fb7,#ffc9de);
+font-family:Poppins,sans-serif;
+text-align:center;
+color:white;
+">
+<h1 style="font-size:55px;">YEAYYY!! ❤️🥹</h1>
+<h2>Makasih udah mau balikan!</h2>
+<p>Semoga kali ini kita sama-sama lebih dewasa 🤍</p>
+<h1 style="font-size:70px;">💖💖💖</h1>
+</div>
+`;
+});
+</script>
+
+</body>
+</html>
